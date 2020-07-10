@@ -1,0 +1,1 @@
+for resources and up-to-date information: [https://classtracker.drteresavasquez.com](https://classtracker.drteresavasquez.com)
